@@ -190,14 +190,13 @@ The graphical controller uses the same CLI and daemon as the other clients.
 One persistent daemon owns the BLE connection. Local clients communicate through a Unix socket rather than establishing independent Bluetooth sessions.
 
 ```mermaid
-graph TD;
-    Watch-->Daemon;
-    Daemon-->Clients;
-    Notifications-->Daemon;
-    Weather-->Daemon;
-    Daemon-->Actions;
-    Actions-->Media;
-    Actions-->CustomCommands;
+flowchart LR
+    Watch[Watch] --> Daemon[Daemon]
+    Daemon --> Clients[CLI and GUI]
+    Notifications[Notifications] --> Daemon
+    Weather[Weather] --> Daemon
+    Daemon --> Actions[Watch actions]
+    Actions --> Integrations[Media and local commands]
 ```
 
 The protocol uses the Moyoung FEEA service, with commands written to FEE2 and responses and events received through FEE3.
