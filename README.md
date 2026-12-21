@@ -14,17 +14,27 @@ Receive desktop notifications and weather updates on your wrist, control music a
 No proprietary companion app required for normal operation.
 
 <p align="center">
-  <img src="assets/x8-watch-notification.jpg"
-       alt="Desktop notification displayed on the X8 smartwatch"
-       width="38%">
-  &nbsp;
-  <img src="assets/x8-gui.png"
-       alt="X8 Linux desktop controller"
-       width="28%">
+  <img src="assets/x8-deploy-pass.jpg"
+       alt="X8 displaying DEPLOY PASS for revision a681e73"
+       width="30%">
+  &nbsp;&nbsp;
+  <img src="assets/x8-ci-notify.png"
+       alt="Matching Linux desktop notification: DEPLOY PASS for revision a681e73, services healthy"
+       width="58%">
 </p>
 
 <p align="center">
-  Linux desktop notifications on the X8 and the Zenity control interface.
+  The X8 reports a successful deployment of the software that connects it to Linux. Both displays show revision <code>a681e73</code>.
+</p>
+
+<p align="center">
+  <img src="assets/x8-gui.png"
+       alt="Zenity interface for controlling the connected X8 smartwatch"
+       width="40%">
+</p>
+
+<p align="center">
+  The Zenity desktop controller.
 </p>
 
 [Engineering article](https://samthetechie.org/engineering/x8-smartwatch/) ·
@@ -149,6 +159,20 @@ X8_PYTHON="$HOME/.local/share/x8/venv/bin/python" \
 ```
 
 Application filtering is configurable. X8-generated notifications are excluded to prevent forwarding loops.
+
+<p align="center">
+  <img src="assets/x8-test-pass.jpg"
+       alt="X8 displaying the CI test-pass notification for revision a681e73"
+       width="25%">
+  &nbsp;&nbsp;
+  <img src="assets/x8-blueman.jpg"
+       alt="X8 displaying a Blueman Bluetooth mouse connection notification"
+       width="25%">
+</p>
+
+<p align="center">
+  A genuine test-pass deployment notification, followed by an ordinary Blueman device notification forwarded from the Linux desktop.
+</p>
 
 ### Media and custom actions
 
