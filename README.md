@@ -191,8 +191,8 @@ One persistent daemon owns the BLE connection. Local clients communicate through
 
 ```mermaid
 flowchart TD
-    Watch["X8 smartwatch"] <-->|BLE| Daemon["x8d"]
-    Daemon <-->|Unix socket| CLI["CLI / Zenity"]
+    Watch["X8 smartwatch"] <--> Daemon["x8d"]
+    Daemon <--> CLI["CLI / Zenity"]
     Notifications["Desktop notifications"] --> Daemon
     Weather["Open-Meteo weather"] --> Daemon
     Daemon --> Actions["Watch actions"]
