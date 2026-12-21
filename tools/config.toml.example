@@ -1,0 +1,41 @@
+[watch]
+address = "AA:BB:CC:DD:EE:FF" # replace with the watch's BLE peer address
+adapter = "auto"
+discovery_timeout = 8.0
+reconnect_delay = 3.0
+command_connect_timeout = 25.0
+
+[weather]
+enabled = false
+provider = "open-meteo"
+latitude = 0.0000 # replace
+longitude = 0.0000 # replace
+timezone = "auto"
+label = "LOC"
+update_interval = 1800
+request_min_interval = 300
+
+[logging]
+max_bytes = 5000000
+backups = 3
+
+[notification_bridge]
+allowlist = []
+denylist = []
+forward_timeout = 5.0
+
+[actions]
+enabled = false
+camera_shutter_command = []
+find_phone_gesture_enabled = false
+find_phone_gesture_timeout = 15.0
+room_initial_state = "off"
+room_toggle_on_command = []
+room_toggle_off_command = []
+reconnect_delay = 3.0
+command_timeout = 15.0
+
+[room_power]
+python = "/usr/bin/python3"
+rgb_bulbs_script = "/path/to/your/rgb_bulbs.py"
+shelly_script = "/path/to/your/shelly.py"

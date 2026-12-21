@@ -1,0 +1,8 @@
+{
+  "source": "https://gadgetbridge.org/internals/specifics/moyoung-protocol/",
+  "authority": "upstream documentation, not a watch capture",
+  "frames": [
+    {"hex": "feea200a3168a3100308", "command": 49, "payload": "68a3100308", "kind": "published example; payload semantics unspecified"},
+    {"hex": "feea200521", "command": 33, "payload": "", "kind": "synthetic get-alarms envelope derived from documentation; never transmitted"}
+  ]
+}

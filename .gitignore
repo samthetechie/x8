@@ -1,0 +1,55 @@
+originals/
+downloads/
+analysis/
+decompiled/
+upstream/
+private/
+.venv*/
+__pycache__/
+*.pyc
+*.apk
+*.apkm
+*.apks
+*.zip
+*.pcap*
+*.btsnoop*
+bugreport*
+
+# Generated / local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.venv/
+.venv*/
+venv/
+node_modules/
+dist/
+build/
+*.egg-info/
+.coverage
+htmlcov/
+.cache/
+# Runtime/local state
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.pid
+# Local credentials
+*.pem
+*.key
+*.p12
+*.pfx
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/

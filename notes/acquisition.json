@@ -1,0 +1,83 @@
+{
+  "status": "acquired_and_fingerprinted",
+  "checked_date": "2026-10-31",
+  "phone": "REA list_adb_devices returned zero devices",
+  "candidate": {
+    "url": "https://www.apkmirror.com/apk/mo-young-limited/da-fit/da-fit-2-9-24-1-g4ae1f0a37a-release/da-fit-2-9-24-1-g4ae1f0a37a-android-apk-download/",
+    "package": "com.crrepa.band.dafit",
+    "versionName": "2.9.24-1-g4ae1f0a37a",
+    "versionCode": 22220,
+    "minSdk": 23,
+    "targetSdk": 36,
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ],
+    "container": "APKM: base APK and 33 splits",
+    "filename": "Third-party APKM filename omitted from public candidate.",
+    "listed_bytes": 180591144,
+    "listed_container_sha256": "85befe8dd64d0c7d67ba3ffd504ec8d50c19016433d64b6d62c1fbd3460adf6a",
+    "listed_certificate_sha256": "37ae1ab5530819420ac6149d66ecb0167a81e1fd5bd9cd06c7fa175c9e11613c",
+    "listed_certificate_sha1": "96c8782c245f54f566d4688d13687b45d8673b0f",
+    "metadata_authority": "APKMirror page, not locally verified artifact",
+    "choice": "Newest listed release at investigation date; includes both supplied Android ABI splits. Exact working phone version takes priority. Host x86_64 does not affect static-analysis ABI choice."
+  },
+  "local": {
+    "artifact_status": "Original APKM retained privately and excluded from this repository.",
+    "bytes": 180591144,
+    "sha256": "85befe8dd64d0c7d67ba3ffd504ec8d50c19016433d64b6d62c1fbd3460adf6a",
+    "base_apk_bytes": 157504139,
+    "base_apk_sha256": "4aa538efa0bf2c46e0ba70b5ab4c2099f9a0a9235c09f660046f0ff285ae7a7b",
+    "components": 34,
+    "certificate_sha256": "37ae1ab5530819420ac6149d66ecb0167a81e1fd5bd9cd06c7fa175c9e11613c",
+    "certificate_sha1": "96c8782c245f54f566d4688d13687b45d8673b0f",
+    "signature_verification": "All 34 APKs completed JAR/V1 checks, policy-dependent as documented; V2/V3 records and certificate fields were structurally parsed but cryptographic V2/V3 verification was not available without apksigner. See notes/apk-signatures.md.",
+    "fingerprint_inventory": "Detailed private analysis outputs are not distributed."
+  },
+  "historical_acquisition_blockers_before_user_supply": [
+    "Shell curl cannot resolve www.apkmirror.com or codeberg.org (exit 6).",
+    "Web tool can inspect catalogue metadata but final download.php fetch returned Cache miss; no binary bytes were acquired.",
+    "Original CRREPA catalogue URL was inaccessible through web tool."
+  ],
+  "limits": [
+    "Release page lists base size 150.21 MB; selected variant lists bundle size 172.23 MB. Neither is a measured local size.",
+    "Listed APKM hash fingerprints a container, not any individual APK.",
+    "A valid signature would establish integrity relative to a signing key, not safety or identity by itself.",
+    "REA inspect_android_package explicitly reports signature_verification=not_performed; verify each APK separately."
+  ],
+  "followup": {
+    "checked_utc": "2026-10-31T21:08:29Z",
+    "workspace_artifacts_found": [
+      "Original APKM retained in private research; excluded from public candidate."
+    ],
+    "candidate_changed": false,
+    "reason": "Keep recorded 22220 candidate for reproducibility; no evidence requires changing it.",
+    "bounded_attempt": {
+      "url": "https://www.apkmirror.com/apk/mo-young-limited/da-fit/da-fit-2-9-24-1-g4ae1f0a37a-release/da-fit-2-9-24-1-g4ae1f0a37a-android-apk-download/",
+      "curl_options": [
+        "--fail",
+        "--location",
+        "--max-time",
+        "25",
+        "--retry",
+        "0"
+      ],
+      "exit_code": 6,
+      "error": "Could not resolve host: www.apkmirror.com",
+      "web_route": "Same candidate page was inaccessible through web tool; no artifact bytes returned.",
+      "further_equivalent_attempts": 0
+    },
+    "manual_destination_satisfied": "The author supplied the complete original APKM privately.",
+    "manual_requirement_status": "satisfied: complete original APKM contains base and all 33 supplied splits",
+    "firmware_status": {
+      "official_update_exists": "current factory backend reported latest for the authentic observed request; future release availability remains temporal",
+      "image_obtained": false,
+      "exact_hardware_match": "not established",
+      "newer_version": "not established",
+      "release_notes_or_connectivity_fixes": "not established",
+      "metadata_lookup": "performed after direct observation that standard 0x2A28 matched the recorded build; factory backend returned code 300012 / Currently the latest version. Private request identifiers omitted.",
+      "endpoint_trace": "notes/firmware-analysis.md"
+    },
+    "path": "Private research artifact, excluded from public candidate."
+  }
+}
