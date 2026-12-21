@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1160" viewBox="0 0 1200 1160" role="img" aria-labelledby="title desc">
+  <title id="title">X8 local Linux control stack</title>
+  <desc id="desc">Only x8d owns the watch's BLE connection. FEE2 carries commands to the X8 and FEE3 returns responses and events. Local Unix-socket clients provide CLI and Zenity control, desktop notification forwarding, watch actions and current weather. Actions use MPRIS and PipeWire, map the camera event to desktop locking, and invoke a room-power wrapper after a guarded Find Phone gesture. The wrapper composes existing Tuya / LSC lighting and Shelly Plug S Gen3 local-control tools outside the smartwatch project. Open-Meteo supplies working current weather over HTTPS.</desc>
+  <style>
+    .paper { fill:#f2f4f3; }
+    .panel { fill:#fff; stroke:#c9d0cd; stroke-width:1.5; }
+    .owner { fill:#fff; stroke:#006f62; stroke-width:2; }
+    .line { fill:none; stroke:#006f62; stroke-width:2; }
+    .arrow { fill:none; stroke:#006f62; stroke-width:2; marker-end:url(#arrow); }
+    .both { fill:none; stroke:#006f62; stroke-width:2; marker-start:url(#arrow); marker-end:url(#arrow); }
+    .h { font:700 27px Arial,Helvetica,sans-serif; fill:#121817; }
+    .body { font:400 22px Arial,Helvetica,sans-serif; fill:#121817; }
+    .note { font:400 20px Arial,Helvetica,sans-serif; fill:#596360; }
+    .mono { font:700 21px "Courier New",Courier,monospace; fill:#006f62; }
+    .label { font:700 17px "Courier New",Courier,monospace; fill:#006f62; letter-spacing:1px; }
+  </style>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#006f62"/></marker></defs>
+  <rect class="paper" width="1200" height="1160"/>
+  <text class="label" x="50" y="42">PERSISTENT BLE OWNER / LOCAL CLIENTS / BIDIRECTIONAL CONTROL</text>
+  <text class="h" x="50" y="82">Linux becomes the watch's companion</text>
+  <rect class="panel" x="430" y="115" width="340" height="80"/>
+  <text class="h" x="600" y="148" text-anchor="middle">X8 smartwatch</text>
+  <text class="note" x="600" y="178" text-anchor="middle">Moyoung / FEEA service</text>
+  <path class="arrow" d="M500 280 V195"/>
+  <path class="arrow" d="M700 195 V280"/>
+  <text class="note" x="480" y="234" text-anchor="end">FEE2 writes</text>
+  <text class="note" x="720" y="234">FEE3 responses / events</text>
+  <rect class="owner" x="350" y="280" width="500" height="110"/>
+  <text class="mono" x="600" y="312" text-anchor="middle">x8d.py — sole BLE owner</text>
+  <text class="body" x="600" y="345" text-anchor="middle">Connection / framing / serialized writes</text>
+  <text class="note" x="600" y="373" text-anchor="middle">Responses and bounded inbound-event streams</text>
+  <path class="line" d="M600 390 V435 H200 V1072"/>
+  <text class="label" x="225" y="463">UNIX SOCKET IPC</text>
+
+  <rect class="panel" x="300" y="475" width="440" height="75"/>
+  <text class="mono" x="320" y="506">x8ctl.py / x8-gui.sh</text>
+  <text class="note" x="320" y="534">CLI and small Zenity front end</text>
+  <path class="both" d="M205 512 H295"/>
+
+  <rect class="panel" x="300" y="585" width="440" height="75"/>
+  <text class="mono" x="320" y="616">x8-notify-bridge.py</text>
+  <text class="note" x="320" y="644">Plain-text notification forwarding</text>
+  <path class="arrow" d="M300 622 H205"/>
+  <rect class="panel" x="830" y="585" width="320" height="75"/>
+  <text class="body" x="850" y="616">Desktop applications</text>
+  <text class="note" x="850" y="644">D-Bus notifications</text>
+  <path class="arrow" d="M830 622 H745"/>
+
+  <rect class="panel" x="300" y="695" width="440" height="75"/>
+  <text class="mono" x="320" y="726">x8-actions.py</text>
+  <text class="note" x="320" y="754">Watch events → guarded local actions</text>
+  <path class="arrow" d="M200 732 H295"/>
+  <rect class="panel" x="830" y="695" width="320" height="75"/>
+  <text class="body" x="850" y="726">MPRIS / PipeWire</text>
+  <text class="note" x="850" y="754">Camera event → desktop lock</text>
+  <path class="arrow" d="M740 732 H825"/>
+  <path class="arrow" d="M740 755 H780 V855 H825"/>
+  <text class="note" x="305" y="823">Find Phone ABA gesture</text>
+  <text class="note" x="305" y="850">gates configured room-power actions</text>
+  <rect class="panel" x="830" y="815" width="320" height="80"/>
+  <text class="mono" x="850" y="846">x8-room-power.py</text>
+  <text class="note" x="850" y="877">Sequential orchestration</text>
+  <path class="arrow" d="M990 895 V920"/>
+  <rect class="panel" x="830" y="925" width="320" height="75"/>
+  <text class="body" x="850" y="947">Existing local-control tools</text>
+  <text class="note" x="850" y="970">Tuya / LSC Wi-Fi lighting</text>
+  <text class="note" x="850" y="992">Shelly Plug S Gen3 (LAN)</text>
+
+  <rect class="panel" x="300" y="1035" width="440" height="75"/>
+  <text class="mono" x="320" y="1066">x8-weather.py</text>
+  <text class="note" x="320" y="1094">Current weather → x8d → command 0x43</text>
+  <path class="arrow" d="M300 1072 H205"/>
+  <rect class="panel" x="830" y="1035" width="320" height="75"/>
+  <text class="body" x="850" y="1066">Open-Meteo</text>
+  <text class="note" x="850" y="1094">Current weather / HTTPS</text>
+  <path class="arrow" d="M830 1072 H745"/>
+  <text class="label" x="50" y="1143">CLIENTS DO NOT OPEN THEIR OWN BLE CONNECTIONS</text>
+</svg>
